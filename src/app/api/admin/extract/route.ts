@@ -87,57 +87,76 @@ export async function POST(request: Request) {
 
     const ai = new GoogleGenAI({ apiKey });
 
-    const response = await ai.models.generateContent({
-      model: "gemini-2.5-flash",
-      contents: [
-        {
-          role: "user",
-          parts: [
+    const candidateModels = ["gemini-3.5-flash", "gemini-3.5-flash-lite"];
+    let response = null;
+    let lastError: unknown = null;
+
+    for (const modelName of candidateModels) {
+      try {
+        response = await ai.models.generateContent({
+          model: modelName,
+          contents: [
             {
-              inlineData: {
-                mimeType: "application/pdf",
-                data: base64Pdf,
-              },
-            },
-            { text: buildExtractionPrompt(requestedSubject, requestedTopic) },
-          ],
-        },
-      ],
-      config: {
-        responseMimeType: "application/json",
-        responseSchema: {
-          type: Type.OBJECT,
-          properties: {
-            detectedSubject: { type: Type.STRING },
-            detectedTopic: { type: Type.STRING },
-            questions: {
-              type: Type.ARRAY,
-              items: {
-                type: Type.OBJECT,
-                properties: {
-                  id: { type: Type.STRING },
-                  question: { type: Type.STRING },
-                  options: {
-                    type: Type.ARRAY,
-                    items: { type: Type.STRING },
+              role: "user",
+              parts: [
+                {
+                  inlineData: {
+                    mimeType: "application/pdf",
+                    data: base64Pdf,
                   },
-                  correctAnswer: { type: Type.STRING },
-                  explanation: { type: Type.STRING },
                 },
-                required: [
-                  "id",
-                  "question",
-                  "options",
-                  "correctAnswer",
-                  "explanation",
-                ],
+                {
+                  text: buildExtractionPrompt(requestedSubject, requestedTopic),
+                },
+              ],
+            },
+          ],
+          config: {
+            responseMimeType: "application/json",
+            responseSchema: {
+              type: Type.OBJECT,
+              properties: {
+                detectedSubject: { type: Type.STRING },
+                detectedTopic: { type: Type.STRING },
+                questions: {
+                  type: Type.ARRAY,
+                  items: {
+                    type: Type.OBJECT,
+                    properties: {
+                      id: { type: Type.STRING },
+                      question: { type: Type.STRING },
+                      options: {
+                        type: Type.ARRAY,
+                        items: { type: Type.STRING },
+                      },
+                      correctAnswer: { type: Type.STRING },
+                      explanation: { type: Type.STRING },
+                    },
+                    required: [
+                      "id",
+                      "question",
+                      "options",
+                      "correctAnswer",
+                      "explanation",
+                    ],
+                  },
+                },
               },
+              required: ["detectedSubject", "detectedTopic", "questions"],
             },
           },
-          required: ["detectedSubject", "detectedTopic", "questions"],
-        },
-      },
-    });
+        });
+        break;
+      } catch (err) {
+        lastError = err;
+      }
+    }
+
+    if (!response) {
+      throw lastError instanceof Error
+        ? lastError
+        : new Error("Gemini failed to process the PDF.");
+    }
 
     const rawText = response.text?.trim();
     if (!rawText) {
