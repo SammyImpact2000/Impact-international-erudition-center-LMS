@@ -1,0 +1,484 @@
+{
+  "title": "UTME Physics Mastery Test: Motion",
+  "subject": "Physics",
+  "topic": "Motion",
+  "durationMinutes": 15,
+  "updatedAt": "2026-12-05T00:40:00.000Z",
+  "questions": [
+    {
+      "id": "q-1",
+      "question": "A boy cycles continuously through a distance of 1.0 km in 5 minutes. Calculate his average speed. (WAEC 1995)",
+      "options": ["2.00 m/s", "3.33 m/s", "5.00 m/s", "20.00 m/s"],
+      "correctAnswer": "B",
+      "explanation": "Average speed = distance / time = 1000 m / (5 × 60 s) = 1000 / 300 = 3.33 m/s."
+    },
+    {
+      "id": "q-2",
+      "question": "An air force jet flying with a speed of 335 m/s went past an anti-aircraft gun. How far is the aircraft 5 s later when the gun was fired? (JAMB 1978)",
+      "options": ["838 m", "3350 m", "670 m", "1675 m"],
+      "correctAnswer": "D",
+      "explanation": "s = v × t = 335 × 5 = 1675 m."
+    },
+    {
+      "id": "q-3",
+      "question": "A car travels with a constant velocity of 45 km/hr for 20 s. What distance does it cover in this time? (NECO 2005)",
+      "options": ["125 m", "250 m", "450 m", "900 m"],
+      "correctAnswer": "B",
+      "explanation": "v = 45 km/hr = 45 × (1000/3600) = 12.5 m/s. Distance s = v × t = 12.5 × 20 = 250 m."
+    },
+    {
+      "id": "q-4",
+      "question": "A body starts from rest and accelerates uniformly at 5 m/s² until it attains a velocity of 25 m/s. Calculate the time taken to attain this velocity. (WAEC 2005)",
+      "options": ["2 s", "5 s", "10 s", "125 s"],
+      "correctAnswer": "B",
+      "explanation": "v = u + at ⇒ 25 = 0 + 5t ⇒ t = 5 s."
+    },
+    {
+      "id": "q-5",
+      "question": "A train has an initial velocity of 44 m/s and an acceleration of −4 m/s². Its velocity after 10 seconds is: (JAMB 1983)",
+      "options": ["2 m/s", "4 m/s", "8 m/s", "12 m/s"],
+      "correctAnswer": "B",
+      "explanation": "v = u + at = 44 + (−4)(10) = 44 − 40 = 4 m/s."
+    },
+    {
+      "id": "q-6",
+      "question": "If a car starts from rest and moves with a uniform acceleration of 10 m/s² for ten seconds, the distance it covers in the last one second of motion is: (JAMB 1985)",
+      "options": ["95 m", "100 m", "500 m", "905 m"],
+      "correctAnswer": "A",
+      "explanation": "s₁₀ = ½(10)(10²) = 500 m; s₉ = ½(10)(9²) = 405 m. Last second = 500 − 405 = 95 m."
+    },
+    {
+      "id": "q-7",
+      "question": "A body starts from rest and moves with uniform acceleration of 6 m/s². What distance does it cover in the third second? (JAMB 1992)",
+      "options": ["15 m", "18 m", "27 m", "30 m"],
+      "correctAnswer": "A",
+      "explanation": "s₃ = ½(6)(3²) = 27 m; s₂ = ½(6)(2²) = 12 m. Third second = 27 − 12 = 15 m."
+    },
+    {
+      "id": "q-8",
+      "question": "A body accelerates uniformly from rest at the rate of 3 m/s² for 8 s. Calculate the distance covered by the body during acceleration. (WAEC 1992)",
+      "options": ["24 m", "48 m", "96 m", "192 m"],
+      "correctAnswer": "C",
+      "explanation": "s = ut + ½at² = 0 + ½(3)(8²) = 96 m."
+    },
+    {
+      "id": "q-9",
+      "question": "A particle starts from rest and moves with a constant acceleration of 0.5 m/s². Calculate the time taken by the particle to cover a distance of 25 m. (WAEC 1993)",
+      "options": ["5 s", "10 s", "25 s", "50 s"],
+      "correctAnswer": "B",
+      "explanation": "25 = ½(0.5)t² ⇒ t² = 100 ⇒ t = 10 s."
+    },
+    {
+      "id": "q-10",
+      "question": "How far will a body move in 4 seconds if uniformly accelerated from rest at the rate of 2 m/s²? (WAEC 1993)",
+      "options": ["8 m", "12 m", "16 m", "32 m"],
+      "correctAnswer": "C",
+      "explanation": "s = ½at² = ½(2)(4²) = 16 m."
+    },
+    {
+      "id": "q-11",
+      "question": "A car takes off from rest and covers a distance of 80 m on a straight road in 10 s. Calculate the magnitude of its acceleration. (WAEC 2002)",
+      "options": ["0.8 m/s²", "1.6 m/s²", "4.0 m/s²", "8.0 m/s²"],
+      "correctAnswer": "B",
+      "explanation": "80 = ½a(10²) ⇒ 80 = 50a ⇒ a = 1.6 m/s²."
+    },
+    {
+      "id": "q-12",
+      "question": "A bus travelling at 15 m/s accelerates uniformly at 4 m/s². What is the distance covered in 10 s? (WAEC 2000)",
+      "options": ["150 m", "200 m", "350 m", "550 m"],
+      "correctAnswer": "C",
+      "explanation": "s = ut + ½at² = 15(10) + ½(4)(10²) = 150 + 200 = 350 m."
+    },
+    {
+      "id": "q-13",
+      "question": "A body starts from rest and accelerates uniformly at 5 m/s². Calculate the time taken by the body to cover a distance of 1 km. (WAEC 2005)",
+      "options": ["10 s", "20 s", "40 s", "200 s"],
+      "correctAnswer": "B",
+      "explanation": "1000 = ½(5)t² ⇒ t² = 400 ⇒ t = 20 s."
+    },
+    {
+      "id": "q-14",
+      "question": "A particle starts from rest and moves with a constant acceleration of 0.5 m/s². The distance covered by the particle in 10 s is: (JAMB 1990)",
+      "options": ["2.5 m", "5.0 m", "25.0 m", "50.0 m"],
+      "correctAnswer": "C",
+      "explanation": "s = ½(0.5)(10²) = 25.0 m."
+    },
+    {
+      "id": "q-15",
+      "question": "A body accelerates uniformly from rest at 2 m/s². Calculate its velocity after travelling 9 m. (WAEC 1988)",
+      "options": ["4.5 m/s", "6.0 m/s", "18.0 m/s", "36.0 m/s"],
+      "correctAnswer": "B",
+      "explanation": "v² = u² + 2as = 0 + 2(2)(9) = 36 ⇒ v = 6.0 m/s."
+    },
+    {
+      "id": "q-16",
+      "question": "A boy moving with a velocity of 3 m/s is brought to rest by a constant force after travelling 15 m. Calculate the retardation. (NECO 2000)",
+      "options": ["0.1 m/s²", "0.2 m/s²", "0.3 m/s²", "0.6 m/s²"],
+      "correctAnswer": "C",
+      "explanation": "0 = 3² + 2a(15) ⇒ 30a = −9 ⇒ a = −0.3 m/s² (retardation = 0.3 m/s²)."
+    },
+    {
+      "id": "q-17",
+      "question": "A car moving with a speed of 90 km/hr was brought to rest by the application of the brakes in 10 s. How far did the car travel after the brakes were applied? (JAMB 1990)",
+      "options": ["125 m", "150 m", "250 m", "15 km"],
+      "correctAnswer": "A",
+      "explanation": "u = 90 km/hr = 25 m/s; v = 0; t = 10 s. s = [(u + v)/2]t = (25/2)(10) = 125 m."
+    },
+    {
+      "id": "q-18",
+      "question": "An aeroplane lands on a runway at a speed of 180 km/hr and is brought to a stop uniformly in 30 seconds. What distance does it cover on the runway before coming to rest? (JAMB 1993)",
+      "options": ["360 m", "540 m", "750 m", "957 m"],
+      "correctAnswer": "C",
+      "explanation": "u = 180 km/hr = 50 m/s; v = 0; t = 30 s. s = [(50 + 0)/2](30) = 750 m."
+    },
+    {
+      "id": "q-19",
+      "question": "Two points on a velocity-time graph have coordinates (5 s, 10 m/s) and (20 s, 20 m/s). Calculate the mean acceleration between the two points. (JAMB 1989)",
+      "options": ["0.67 m/s²", "0.83 m/s²", "1.50 m/s²", "2.00 m/s²"],
+      "correctAnswer": "A",
+      "explanation": "a = (v₂ − v₁)/(t₂ − t₁) = (20 − 10)/(20 − 5) = 10/15 = 0.67 m/s²."
+    },
+    {
+      "id": "q-20",
+      "question": "A motor vehicle is brought to rest from a speed of 15 m/s in 20 seconds. Calculate the retardation. (JAMB 1994)",
+      "options": ["0.75 m/s²", "1.33 m/s²", "5.00 m/s²", "7.50 m/s²"],
+      "correctAnswer": "A",
+      "explanation": "a = (0 − 15)/20 = −0.75 m/s² (retardation = 0.75 m/s²)."
+    },
+    {
+      "id": "q-21",
+      "question": "A particle moving in a straight line with uniform deceleration has a velocity of 40 m/s at a point P, 20 m/s at a point Q, and comes to rest at a point R where QR = 50 m. Calculate the distance PQ. (WAEC 1990)",
+      "options": ["50 m", "100 m", "150 m", "200 m"],
+      "correctAnswer": "C",
+      "explanation": "For QR: 0 = 20² + 2a(50) ⇒ a = −4 m/s². For PQ: 20² = 40² + 2(−4)s ⇒ 8s = 1200 ⇒ s = 150 m."
+    },
+    {
+      "id": "q-22",
+      "question": "A mango fruit drops from a branch 10 m above the ground. Just before hitting the ground, its velocity is (g = 10 m/s²): (JAMB 1982)",
+      "options": ["10√2 m/s", "10/√2 m/s", "100 m/s", "5√2 m/s"],
+      "correctAnswer": "A",
+      "explanation": "v² = 2gh = 2(10)(10) = 200 ⇒ v = √200 = 10√2 m/s."
+    },
+    {
+      "id": "q-23",
+      "question": "A palm fruit drops to the ground from the top of a tree 45 m tall. How long does it take to reach the ground? (g = 10 m/s²) (JAMB 1978 / WAEC 1991)",
+      "options": ["9 s", "4.5 s", "6 s", "3 s"],
+      "correctAnswer": "D",
+      "explanation": "45 = ½(10)t² ⇒ t² = 9 ⇒ t = 3 s."
+    },
+    {
+      "id": "q-24",
+      "question": "An object is released from rest at a height of 25 m. Calculate the time it takes to fall to the ground. (g = 10 m/s²) (WAEC 2002)",
+      "options": ["1.50 s", "2.24 s", "2.50 s", "5.00 s"],
+      "correctAnswer": "B",
+      "explanation": "25 = ½(10)t² ⇒ t² = 5 ⇒ t = √5 ≈ 2.24 s."
+    },
+    {
+      "id": "q-25",
+      "question": "A stone is dropped from the top of a tower of height 11.25 m. Calculate the time it will take to reach the ground. (g = 10 m/s²) (NECO 2004)",
+      "options": ["1.12 s", "1.50 s", "2.25 s", "3.00 s"],
+      "correctAnswer": "B",
+      "explanation": "11.25 = ½(10)t² ⇒ t² = 2.25 ⇒ t = 1.50 s."
+    },
+    {
+      "id": "q-26",
+      "question": "A small metal ball is thrown vertically upwards from the top of a tower with an initial velocity of 20 m/s. If the ball took a total of 6 seconds to reach the ground level, determine the height of the tower (g = 10 m/s²). (JAMB 1991)",
+      "options": ["60 m", "80 m", "100 m", "120 m"],
+      "correctAnswer": "A",
+      "explanation": "Time up = 20/10 = 2 s (h₁ = 20 m). Time down = 4 s (h₂ = ½×10×4² = 80 m). Tower height = 80 − 20 = 60 m."
+    },
+    {
+      "id": "q-27",
+      "question": "A piece of stone is projected vertically upwards with a speed of 25 m/s. Determine its speed at its highest point reached. (WAEC 2005)",
+      "options": ["0.0 m/s", "10.0 m/s", "12.5 m/s", "25.0 m/s"],
+      "correctAnswer": "A",
+      "explanation": "At the highest point of vertical projection, instantaneous velocity is momentarily 0.0 m/s."
+    },
+    {
+      "id": "q-28",
+      "question": "In free fall, a body of mass 1 kg drops from a height of 125 m from rest in 5 s. How long will it take another body of mass 2 kg to fall from rest from the same height? (g = 10 m/s²) (JAMB 1998)",
+      "options": ["5 s", "10 s", "12 s", "15 s"],
+      "correctAnswer": "A",
+      "explanation": "Free-fall time is independent of mass (h = ½gt²); therefore it also takes 5 s."
+    },
+    {
+      "id": "q-29",
+      "question": "A ball thrown vertically upward reaches a maximum height of 50 m above the level of projection. Calculate the time taken to reach the maximum height (g = 10 m/s²). (WAEC 2001)",
+      "options": ["2.50 s", "3.16 s", "5.00 s", "10.00 s"],
+      "correctAnswer": "B",
+      "explanation": "Time to max height equals free-fall time from 50 m: 50 = ½(10)t² ⇒ t = √10 ≈ 3.16 s."
+    },
+    {
+      "id": "q-30",
+      "question": "A car accelerates uniformly from rest at 5 m/s². Determine its speed after 10 s. (WAEC 2006)",
+      "options": ["2.0 m/s", "15.0 m/s", "25.0 m/s", "50.0 m/s"],
+      "correctAnswer": "D",
+      "explanation": "v = u + at = 0 + 5(10) = 50.0 m/s."
+    },
+    {
+      "id": "q-31",
+      "question": "A bullet fired vertically upward from a gun held 2.0 m above the ground reaches its maximum height in 4.0 s. Calculate its initial velocity (g = 10 m/s²). (JAMB 2009 / NECO 2006)",
+      "options": ["10 m/s", "8 m/s", "40 m/s", "20 m/s"],
+      "correctAnswer": "C",
+      "explanation": "v = u − gt ⇒ 0 = u − 10(4.0) ⇒ u = 40 m/s."
+    },
+    {
+      "id": "q-32",
+      "question": "What is the total time of flight of an object projected vertically upwards with a speed of 30 m/s? (g = 10 m/s²) (NECO 2007)",
+      "options": ["3.0 s", "6.0 s", "9.0 s", "15.0 s"],
+      "correctAnswer": "B",
+      "explanation": "Total time of flight T = 2u/g = 2(30)/10 = 6.0 s."
+    },
+    {
+      "id": "q-33",
+      "question": "A car starts from rest and accelerates uniformly at a rate of 5.0 m/s². Calculate the magnitude of its velocity after moving through 100 m. (NECO 2007)",
+      "options": ["20.00 m/s", "25.00 m/s", "31.62 m/s", "50.00 m/s"],
+      "correctAnswer": "C",
+      "explanation": "v² = 2as = 2(5.0)(100) = 1000 ⇒ v = √1000 ≈ 31.62 m/s."
+    },
+    {
+      "id": "q-34",
+      "question": "An object of mass 2 kg moves with uniform speed of 10 m/s for 5 s along a straight path. Determine the magnitude of its acceleration. (WAEC 2007)",
+      "options": ["0 m/s²", "2 m/s²", "5 m/s²", "10 m/s²"],
+      "correctAnswer": "A",
+      "explanation": "Uniform speed along a straight path means zero change in velocity, so acceleration = 0 m/s²."
+    },
+    {
+      "id": "q-35",
+      "question": "A body moving with an initial velocity u accelerates until it attains a velocity of v within time t. The distance s covered by the body is given by the expression: (WAEC 2007)",
+      "options": ["s = [(v − u)/2]t", "s = [(v + 2u)/2]t", "s = [(v + u)/2]t", "s = [(2v − u)/2]t"],
+      "correctAnswer": "C",
+      "explanation": "Distance = average velocity × time = [(v + u)/2]t."
+    },
+    {
+      "id": "q-36",
+      "question": "A body moving with a velocity of 50 m/s is brought to rest in 30 s by a constant retarding force. Calculate the distance covered by the body. (NECO 2008)",
+      "options": ["300 m", "500 m", "750 m", "1500 m"],
+      "correctAnswer": "C",
+      "explanation": "s = [(50 + 0)/2](30) = 750 m."
+    },
+    {
+      "id": "q-37",
+      "question": "A ball is thrown vertically upwards with a speed of 20 m/s. Calculate the maximum height reached (g = 10 m/s²). (NECO 2008)",
+      "options": ["10.0 m", "20.0 m", "40.0 m", "200.0 m"],
+      "correctAnswer": "B",
+      "explanation": "H = u²/(2g) = 20²/(2×10) = 400/20 = 20.0 m."
+    },
+    {
+      "id": "q-38",
+      "question": "The motion of the moving skin of a talking drum can rightly be described as: (JAMB 1980)",
+      "options": ["translational", "random", "rotational", "oscillatory"],
+      "correctAnswer": "D",
+      "explanation": "A beaten drum skin vibrates to-and-fro about its mean position, which is oscillatory motion."
+    },
+    {
+      "id": "q-39",
+      "question": "The driver in a motor car, of which the total mass is 800 kg and which is travelling at 20 m/s, suddenly observes a stationary dog in his path 50 m ahead. If the car brakes can exert a force of 2000 N, what will most likely happen? (JAMB 1981)",
+      "options": [
+        "The car will stop immediately the driver notices the dog",
+        "The car will stop 30 m after hitting the dog",
+        "The car will stop 20 m in front of the dog",
+        "The car will stop 5 m beyond the dog"
+      ],
+      "correctAnswer": "B",
+      "explanation": "a = −F/m = −2000/800 = −2.5 m/s². Stopping distance s = u²/(2a) = 400/5 = 80 m (30 m past the dog)."
+    },
+    {
+      "id": "q-40",
+      "question": "A body falls freely under gravity (g = 9.8 m/s²) from a height of 40 m on to the top of a platform 0.8 m above the ground. Its velocity on reaching the platform is: (JAMB 1981)",
+      "options": ["784 m/s", "80 m/s", "39.2 m/s", "27.7 m/s"],
+      "correctAnswer": "D",
+      "explanation": "Effective height h = 40 − 0.8 = 39.2 m. v = √(2 × 9.8 × 39.2) = √768.32 ≈ 27.7 m/s."
+    },
+    {
+      "id": "q-41",
+      "question": "Two particles X and Y starting from rest cover the same distance. The acceleration of X is twice that of Y. The ratio of the time taken by X to that taken by Y is: (JAMB 1981)",
+      "options": ["1/2", "2", "1/√2", "√2"],
+      "correctAnswer": "C",
+      "explanation": "s = ½at² ⇒ t ∝ 1/√a. Since aX = 2aY, tX/tY = √(aY/aX) = 1/√2."
+    },
+    {
+      "id": "q-42",
+      "question": "Which of the following statements is true of a body which is moving in a straight line with uniform acceleration? The velocity of the body: (JAMB 1982)",
+      "options": [
+        "is also uniform",
+        "must always be zero when the body stops accelerating",
+        "will increase with time in the direction of the acceleration",
+        "is equal to the quotient of distance travelled and time"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Uniform acceleration means velocity increases by equal amounts in equal time intervals in the direction of acceleration."
+    },
+    {
+      "id": "q-43",
+      "question": "The distance travelled by a particle starting from rest is plotted against the square of the time elapsed from the commencement of motion. The resulting graph is linear. The slope of this graph is a measure of: (JAMB 1984)",
+      "options": ["Initial displacement", "Initial velocity", "Acceleration", "Half the acceleration"],
+      "correctAnswer": "D",
+      "explanation": "From s = ½at², plotting s against t² gives a straight line with slope = ½a (half the acceleration)."
+    },
+    {
+      "id": "q-44",
+      "question": "Two objects, one having three times the mass of the other, are dropped at the same time from a tall building. When they are above the ground, the two objects will have the same: (JAMB 1986)",
+      "options": ["Momentum", "Kinetic energy", "Potential energy", "Acceleration"],
+      "correctAnswer": "D",
+      "explanation": "All bodies in free fall experience the same gravitational acceleration g regardless of mass."
+    },
+    {
+      "id": "q-45",
+      "question": "A stone Q is thrown with velocity at an angle of 75° to the horizontal. Another stone R is thrown with the same velocity but at an angle of 15° to the horizontal. The ranges covered by the stones will be: (JAMB 1992)",
+      "options": ["Greater for Q", "Greater for R", "The same for Q and R", "Greater for the heavier of the stones"],
+      "correctAnswer": "C",
+      "explanation": "Complementary angles (75° + 15° = 90°) launched at the same speed produce identical horizontal ranges."
+    },
+    {
+      "id": "q-46",
+      "question": "An object is projected with velocity of 80 m/s at an angle of 30° to the horizontal. The maximum height reached is (g = 10 m/s²): (JAMB 1994)",
+      "options": ["20 m", "80 m", "160 m", "320 m"],
+      "correctAnswer": "B",
+      "explanation": "H = (u² sin²30°)/(2g) = (6400 × 0.25)/20 = 80 m."
+    },
+    {
+      "id": "q-47",
+      "question": "When a ball rolls on a smooth level ground, the motion of its centre is: (JAMB 1995)",
+      "options": ["Translational", "Oscillatory", "Random", "Rotational"],
+      "correctAnswer": "A",
+      "explanation": "While the rim rotates, the centre of mass of a rolling ball moves in a straight line (translational motion)."
+    },
+    {
+      "id": "q-48",
+      "question": "The distance x m travelled by a particle in time t seconds is described by the equation x = 10 + 12t². Find the average speed of the particle between the time interval t = 2 s and t = 5 s. (JAMB 1997)",
+      "options": ["60 m/s", "72 m/s", "84 m/s", "108 m/s"],
+      "correctAnswer": "C",
+      "explanation": "At t = 2 s, x = 10 + 48 = 58 m. At t = 5 s, x = 10 + 300 = 310 m. Avg speed = (310 − 58)/(5 − 2) = 252/3 = 84 m/s."
+    },
+    {
+      "id": "q-49",
+      "question": "Two bodies X and Y are projected on the same horizontal plane, with the same initial speed but at angles 30° and 60° respectively to the horizontal. Neglecting air resistance, the ratio of the range of X to that of Y is: (JAMB 1997)",
+      "options": ["1 : 1", "1 : 2", "√3 : 1", "1 : √3"],
+      "correctAnswer": "A",
+      "explanation": "30° and 60° are complementary angles (30° + 60° = 90°), so RX = RY ⇒ ratio is 1 : 1."
+    },
+    {
+      "id": "q-50",
+      "question": "The velocity v of a particle in a time t is given by the equation v = 10 + 2t². Find the instantaneous acceleration after 5 seconds. (JAMB 2000)",
+      "options": ["10 m/s²", "15 m/s²", "20 m/s²", "60 m/s²"],
+      "correctAnswer": "C",
+      "explanation": "a = dv/dt = 4t. At t = 5 s, a = 4(5) = 20 m/s²."
+    },
+    {
+      "id": "q-51",
+      "question": "A motorcyclist travelling at 30 m/s starts to apply his brakes when he is 50 m from the traffic light that has just turned red. If he just reached the traffic light, his deceleration is: (JAMB 2005)",
+      "options": ["5 m/s²", "9 m/s²", "10 m/s²", "18 m/s²"],
+      "correctAnswer": "B",
+      "explanation": "0 = 30² + 2a(50) ⇒ 100a = −900 ⇒ deceleration = 9 m/s²."
+    },
+    {
+      "id": "q-52",
+      "question": "The motion of smoke particles from a chimney is typical of: (JAMB 2006)",
+      "options": ["oscillatory motion", "rotational motion", "circular motion", "random motion"],
+      "correctAnswer": "D",
+      "explanation": "Smoke particles move erratically in all directions due to air collisions (random motion)."
+    },
+    {
+      "id": "q-53",
+      "question": "A stone and a feather are dropped from the same height above the earth surface. Ignoring air resistance, which of the following is correct? (JAMB 2010)",
+      "options": [
+        "The stone and feather will both reach the ground at the same time",
+        "The stone will reach the ground first",
+        "The feather will reach the ground first",
+        "The feather will be blown away by the wind while stone will drop steadily"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Without air resistance, both accelerate at g and reach the ground simultaneously."
+    },
+    {
+      "id": "q-54",
+      "question": "A car moves with an initial velocity of 25 m/s and reaches a velocity of 45 m/s in 10 s. What is the acceleration of the car? (JAMB 2010)",
+      "options": ["5 m/s²", "25 m/s²", "20 m/s²", "2 m/s²"],
+      "correctAnswer": "D",
+      "explanation": "a = (45 − 25)/10 = 20/10 = 2 m/s²."
+    },
+    {
+      "id": "q-55",
+      "question": "If it takes an object 3 s to fall freely to the ground from a certain height, what is the distance covered by the object? (g = 10 m/s²) (JAMB 2011)",
+      "options": ["45 m", "60 m", "90 m", "30 m"],
+      "correctAnswer": "A",
+      "explanation": "h = ½gt² = ½(10)(3²) = 45 m."
+    },
+    {
+      "id": "q-56",
+      "question": "Calculate the total distance covered by a train before coming to rest if its initial speed is 30 m/s with a constant retardation of 0.1 m/s². (JAMB 2012)",
+      "options": ["5500 m", "4500 m", "4200 m", "3000 m"],
+      "correctAnswer": "B",
+      "explanation": "s = u²/(2a) = 30²/(2 × 0.1) = 900/0.2 = 4500 m."
+    },
+    {
+      "id": "q-57",
+      "question": "A car starts from rest and moves with a uniform acceleration of 30 m/s² for 20 s. Calculate the distance covered at the end of the motion. (JAMB 2012)",
+      "options": ["6 km", "12 km", "18 km", "24 km"],
+      "correctAnswer": "A",
+      "explanation": "s = ½(30)(20²) = 6000 m = 6 km."
+    },
+    {
+      "id": "q-58",
+      "question": "A train with an initial velocity of 20 m/s is subjected to a uniform deceleration of 2 m/s². The time required to bring the train to a complete halt is: (JAMB 2013 / 2015)",
+      "options": ["5 s", "10 s", "20 s", "40 s"],
+      "correctAnswer": "B",
+      "explanation": "t = (v − u)/a = (0 − 20)/(−2) = 10 s."
+    },
+    {
+      "id": "q-59",
+      "question": "Which type of motion do the wheels of a moving car undergo? (JAMB 2014)",
+      "options": [
+        "Random and translational motion",
+        "Rotational and oscillatory motion",
+        "Translational and rotational motion",
+        "Vibratory and translational motion"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Car wheels rotate about their axles while translating forward along the road."
+    },
+    {
+      "id": "q-60",
+      "question": "A shooter wants to fire a bullet in such a way that its horizontal range is equal to three times its maximum height. At what angle should he fire the bullet to achieve this? (JAMB 2006)",
+      "options": ["53°", "68°", "30°", "45°"],
+      "correctAnswer": "A",
+      "explanation": "R = 3H ⇒ (u² sin 2θ)/g = 3(u² sin²θ)/(2g) ⇒ tan θ = 4/3 ⇒ θ ≈ 53°."
+    },
+    {
+      "id": "q-61",
+      "question": "What is the acceleration between two points on a velocity-time graph which has coordinates (10 s, 15 m/s) and (20 s, 35 m/s)? (JAMB 2009)",
+      "options": ["1.75 m/s²", "3.50 m/s²", "1.00 m/s²", "2.00 m/s²"],
+      "correctAnswer": "D",
+      "explanation": "a = (35 − 15)/(20 − 10) = 20/10 = 2.00 m/s²."
+    },
+    {
+      "id": "q-62",
+      "question": "A projectile is fired from the ground level with a velocity of 300 m/s at an angle of 30° to the horizontal. Calculate the time taken to reach the maximum height (g = 10 m/s²). (JAMB 2015)",
+      "options": ["25 s", "30 s", "20 s", "15 s"],
+      "correctAnswer": "D",
+      "explanation": "t = (u sin θ)/g = (300 × 0.5)/10 = 15 s."
+    },
+    {
+      "id": "q-63",
+      "question": "A football is hit with a velocity of 6 m/s at an angle of 30° to the horizontal. The time of flight of the ball is (g = 10 m/s²): (JAMB 2016)",
+      "options": ["0.6 s", "0.4 s", "5 s", "0.3 s"],
+      "correctAnswer": "A",
+      "explanation": "T = (2u sin θ)/g = (2 × 6 × 0.5)/10 = 0.6 s."
+    },
+    {
+      "id": "q-64",
+      "question": "A car has an initial velocity of 40 m/s and retards at 3 m/s². Calculate its velocity after 10 s. (JAMB 2017)",
+      "options": ["10 m/s", "4 m/s", "40 m/s", "20 m/s"],
+      "correctAnswer": "A",
+      "explanation": "v = u + at = 40 + (−3)(10) = 10 m/s."
+    },
+    {
+      "id": "q-65",
+      "question": "A body moving at 20 m/s decelerates uniformly at 5 m/s² till its speed becomes 10 m/s. The distance covered within this period is: (JAMB 2017)",
+      "options": ["30 m", "20 m", "50 m", "60 m"],
+      "correctAnswer": "A",
+      "explanation": "v² = u² + 2as ⇒ 10² = 20² + 2(−5)s ⇒ 10s = 300 ⇒ s = 30 m."
+    }
+  ]
+}
